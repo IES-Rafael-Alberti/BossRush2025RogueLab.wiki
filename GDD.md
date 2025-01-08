@@ -1,23 +1,25 @@
-# Secrets (GameOff 2024)
+# Spin (GameOff 2024)
 
 ## Introducción
 
-Secrets (Nombre provisional) es un proyecto desarrollado para la Game Off 2024, una Jam que se organiza cada años donde participan diferentes desarrolladores, la gran mayoría principiantes. El objetivo es crear un juego en un mes con una temáticas elegida. En este caso 'Secrets'.
-En este caso, nuestro proyecto es un juego de suspense y misterio donde el jugador tendrá que escapar de un lugar resolviendo varios puzzles y acertijos.
+Super InterGalactic Death Tournament (Nombre provisional). Para esta Boss Rush de 2025, una jam donde tenemos que crear varios bosses con mecanicas desafiantes y divertidas (o frustrantes), hemos decidido crear un juego con la temática de la boss rush: Spin. En este caso, nuestro proyecto de juego consiste en un coliseo donde tendremos que enfrentarnos a los participantes de la Super InterGalactic Death Tournament utilizando el ritmo de la musica.
 
 ## Inspiración
 
-**12 Minutes**
+**Hi-Fi Rush**
 
-Un juego basado en cambiar el futuro donde mueres, o tu mujer muere o es llevada a prisión, etc... En él tendrás que descubrir que es lo que pasa y porque cada vez que algo sale mal el tiempo vuelve hacia atrás. Como si fuese el día de la marmota.
+Hi-Fi Rush es un videojuego de tipo hack and slash con diversas mecánicas de ritmo y plataformas, el juego se desarrolla en múltiples etapas lineales que representan varias divisiones de la corporación antagonista. Cada división se basa en un estilo musical particular y el prota participa en batallas contra jefes en varios puntos.
 
-**Corpse Party**
+**Metal: Hellsinger**
 
-Un juego de terror y gore donde unos alumnos viajan a otra dimensión de la escuela. Aquí todo es mucho más oscuro y lúgubre, lleno de fantasmas y criaturas que empiezan a matar a los alumnos. El objetivo es escapar de esta dimensión y volver a tu mundo original.
+Metal: Hellsinger es un juego de ritmo mezclado con juego de disparos en primera persona, diseñado en torno a la fórmula clásica de diferentes arenas en sucesión, donde te enfrentas a multitud de enemigos que tienes que derrotar para poder progresar. 
+
+**Crypt of the NecroDancer**
+Crypt of the NecroDancer es un juego de exploración de mazmorras bidimensional en 2D en el que el jugador controla uno de una selección de personajes para explorar varios niveles de una mazmorra subterránea que se genera de forma aleatoria, la mecánica principal es moverse a través de las casillas al ritmo, recompensando al jugador por no para de moverse.
 
 ## Experiencia del jugador
 
-En nuestro proyecto el jugador se encontrará en un apartamento pequeño donde tendrás que interactuar con él para ir descubriendo diferentes pistas y objetos para resolver los puzzles. Rompecabezas que poco a pocos irán desvelando la razón por la cual estás en ese piso y también que te ayudarán a escapar de él.
+Con nuestro juego, el jugador manejara a un personaje que tendrá que sobrevivir a una serie de mécanicas llevando al jugador a situaciones complicadas y de concentración, ya que estará obligado a utilizar el ritmo para hacer todos sus movimientos.
 
 ## Plataformas
 
@@ -25,29 +27,29 @@ El juego saldrá para ordenadores y navegador. Concretamente para Windows y Linu
 
 ## Software usado
 
-- Godot 4.3
-- Libresprite
+- Unity 6
+- Blender
 - FLStudio
 - Affinity Designer 2
 
 ## Género
 
-Thriller, rompecabezas, misterio
+Ritmo, Acción, Cartoon, Lucha, Shooter
 
 ## Audiencia dirigida
 
-El juego al tocar temas maduros y tener una perspectiva psicodélica sobre algunos temas, es evidente que el juego no es para todos los públicos. Eso, sumando a su lenguaje soez y posesión de sustancias. El juego está pensado para un público que sea mayoritariamente mayor de 16 años.
+La temática del juego esta totalmente orientada al ritmo, por lo que cualquier persona que le guste la música puede jugar, y no solo la gente que le guste la música, todo aquel que quiera aceptar el reto puede intentarlo. En este caso tendremos que pelear contra ciertos jefes por lo que esta orientado para jugadores mayores de 12 años.
 
 # Concepto
 
 ## Gameplay
 
-El jugador podrá moverse con completa libertad por el apartamento en una vista top-down. Podrá interactuar con casi todos los objetos del escenario para ir recogiendo pistas. Los rompecabezas tienen sus propia vista y jugabilidad para poder resolver puzzles y acertijos diferentes y que no todos sean iguales. Como por ejemeplo, un puzzle donde tienes arrastrar y soltar papeles para ordenarlos.
+El juego se centra completamente en el personaje principal y los jefes, en este caso el personaje estará dando vueltas alrededor de los jefes y mientras tanto, estos, nos estarán lanzando ataques. El objetivo del jugador es esquivar, saltar, atacar o hacer parry pero siempre al ritmo de la música, ya que si lo hace en el momento justo este se vera recompensado con mas daño o curándose.
 
 ## Objetivos del juego
 
-- Avanzar en los diferentes niveles para completar la historia.
-- Descubrir todos los finales.
+- Derrotar a los diferentes jefes
+- Masterizar el ritmo.
 - Divertirse.
 
 ## Concept Art
@@ -55,17 +57,14 @@ El jugador podrá moverse con completa libertad por el apartamento en una vista 
 Concepts arts de puzles, escenarios y personajes realizados durante el proceso de la creación del juego.
 
 ### Concept original del escenario
-![](https://github.com/IES-Rafael-Alberti/GameOff2024RogueLab/blob/main/Concept%20Art/Boceto_Escenario.png)
+
 
 ### Proceso de creación del escenario
-![](https://github.com/IES-Rafael-Alberti/GameOff2024RogueLab/blob/main/Concept%20Art/Escenario_Blank.png)
 
-### Concept de personajes
-![](https://github.com/IES-Rafael-Alberti/GameOff2024RogueLab/blob/main/Concept%20Art/Boceto_Francesco.png)
-![](https://github.com/IES-Rafael-Alberti/GameOff2024RogueLab/blob/main/Concept%20Art/Boceto_Francesco_Cuerpo_Ropa.png)
-![](https://github.com/IES-Rafael-Alberti/GameOff2024RogueLab/blob/main/Concept%20Art/Boceto_Mario.png)
 
-### Concepts de los puzles
+### Concept del personaje principal
+
+### Concepts de los jefes
 
 # Requerimientos del sistema
 
