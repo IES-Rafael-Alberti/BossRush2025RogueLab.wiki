@@ -27,6 +27,7 @@ El mecha atacara girando sobre si mismo a gran velocidad para la preparación y 
 ### Referencias
 ![image](https://st2.depositphotos.com/4100307/6461/v/950/depositphotos_64615337-stock-illustration-color-music-volume.jpg)
 ![image](https://github.com/user-attachments/assets/09f8c7a9-0592-4d4b-a7e1-e05e866a9220)
+![image](https://github.com/user-attachments/assets/e6f18f76-8578-45e4-910c-1071cd82dc85)
 
 ***
 
